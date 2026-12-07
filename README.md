@@ -52,5 +52,4 @@ GitHub Actions → ECR → EC2 vía SSM. Segmentación por VPC y Security Groups
 ---
 
 ## Formación
-Duoc UC — formación en desarrollo de software y ciberseguridad.
 TryHackMe — Pre-Security · Cybersecurity 101 · Jr. Penetration Tester.
